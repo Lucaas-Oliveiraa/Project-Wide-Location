@@ -1,0 +1,133 @@
+* {
+
+    font-family: 'raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+
+.link-header {
+
+    height: 20px;
+    width: 87px;
+    margin-right: 32px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    cursor:pointer;
+}
+
+.button-header {
+
+    background: #6FBF44;
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border: 1px;
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+    cursor:pointer;
+}
+
+.img-logo {
+
+    width: 595px;
+    height: 500px;
+    margin-left: 121px;
+    margin-top: 163px;
+    display: inline-block;
+}
+
+.title-section {
+
+    width: 582px;
+    height: 184px;
+    margin-left: 801px;
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    margin-left: 84.82px;
+}
+
+.paragraph-section {
+
+    width: 493px;
+    height: 99px;
+    font-size: 18px;
+    margin-top: 47px;
+    margin-left: 84.82px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+}
+
+.button-section {
+
+    width: 112px;
+    height: 27px;
+    margin-top: 55px;
+    margin-left: 84.82px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    background: transparent;
+    border: none;
+    color:#6FBF44;
+    cursor:pointer;
+}
+
+section {
+
+    display: inline-block;
+    margin-left: 84.82px;
+}
+
+/* Telas menores: imagem em cima, texto embaixo */
+@media (max-width: 1480px) {
+    .img-logo {
+        display: block;
+        margin: clamp(32px, 8vw, 80px) auto 0;
+    }
+
+    section {
+        display: block;
+        max-width: 620px;
+        margin: 32px auto;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .title-section,
+    .paragraph-section {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .button-section {
+        margin-left: 0;
+        margin-top: 32px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    header {
+        margin-left: 0;
+        padding: 0 16px;
+        text-align: center;
+    }
+
+    .link-header {
+        display: inline-block;
+        width: auto;
+        margin: 0 8px 12px;
+    }
+}
