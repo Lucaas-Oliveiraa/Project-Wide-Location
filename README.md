@@ -6,7 +6,7 @@
 <h3 align="center">Nessa tela foi utilizado HTML para fazer a estrutura do Site e CSS para estilizá-lo.</h3>
 
 <figure>
-  <img src="https://github.com/Lucaas-Oliveiraa/Project-Wide-Location/blob/master/Assets/wide-location-desktop.jpeg?raw=true">
+  <img src="https://github.com/Lucaas-Oliveiraa/Project-Wide-Location/blob/master/Assets/wide-location-pc.jpeg?raw=true">
   <figcaption>Print da Interface Desktop</figcaption>
 </figure>
 <br>
